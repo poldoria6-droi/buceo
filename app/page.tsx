@@ -90,7 +90,7 @@ export default function HomePage() {
           className="hero-bg-image"
         />
         <div className="hero-overlay" aria-hidden="true" />
-        <div className="container reference-hero-inner">
+        <div className="container reference-hero-inner reference-hero-layout">
           <div className="reference-hero-copy">
             <span className="reference-kicker">BUCEO ATLAS · ESPAÑA</span>
             <h1>
@@ -125,8 +125,6 @@ export default function HomePage() {
               <Link href="/actividades#mapa">Mapa interactivo</Link>
             </div>
 
-            <ChristmasHeroCard />
-
             <div className="reference-stat-row">
               {stats.map(([value, label], i) => (
                 <div className="reference-stat" key={label}>
@@ -137,6 +135,8 @@ export default function HomePage() {
               ))}
             </div>
           </div>
+
+          <ChristmasHeroCard />
         </div>
         <div className="reference-swoosh" aria-hidden="true" />
       </section>
@@ -190,7 +190,7 @@ export default function HomePage() {
             {christmasGiftPicks.map(({ activity, giftTag, giftNote }) => (
               <article className="guide-card" key={activity.slug}>
                 <div className="xmas-card-top">
-                  <span className="xmas-badge">🎁 {giftTag}</span>
+                  <span className="xmas-badge">✦ {giftTag}</span>
                   <span className="xmas-gift-pill">{giftNote}</span>
                 </div>
                 <span className="eyebrow">
@@ -212,7 +212,7 @@ export default function HomePage() {
               </p>
             </div>
             <div style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap" }}>
-              <Link href="/actividades" className="button button-primary">
+              <Link href="/actividades" className="button button-xmas-festive">
                 Explorar actividades para regalar →
               </Link>
               <Link href="/guias/regalar-bautismo-o-curso-de-buceo" className="button button-ghost">
