@@ -177,14 +177,14 @@ export const guides: GuideMeta[] = [
   },
   {
     slug: "regalar-bautismo-o-curso-de-buceo",
-    title: "Regalar un bautismo o curso de buceo en España: ofertas Black Friday y Navidad",
-    metaTitle: "Regalar Bautismo o Curso de Buceo: Ofertas Black Friday y Navidad",
+    title: "Regalar un bautismo o curso de buceo en España: guía para Navidad y Reyes",
+    metaTitle: "Regalar Bautismo o Curso de Buceo en Navidad y Reyes · Precios y Bono sin Fecha",
     description:
-      "Guía para regalar un bautismo de buceo o curso Open Water en Navidad, Reyes y Black Friday: descuentos de hasta el 43 %, precios reales y bono sin fecha.",
-    tag: "Black Friday y Regalos",
-    ctaLabel: "Ver ofertas y guía para regalar →",
+      "Guía completa para regalar un bautismo de buceo o curso Open Water en Navidad y Reyes: precios reales, bono regalo sin fecha fija y mejores destinos.",
+    tag: "Navidad y Regalos",
+    ctaLabel: "Ver guía para regalar →",
     publishedAt: "2026-11-03",
-    updatedAt: "2026-11-16",
+    updatedAt: "2026-12-01",
   },
   {
     slug: "buceo-en-la-herradura-maro-y-almunecar",

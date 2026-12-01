@@ -849,8 +849,8 @@ html, body {
   }
 }
 
-/* Black Friday & Christmas Gift Campaign Styles */
-#ofertas-black-friday-navidad {
+/* Christmas Gift Campaign Styles */
+#regalar-buceo-navidad {
   scroll-margin-top: 80px;
 }
 .reference-hero-layout {
@@ -859,149 +859,154 @@ html, body {
   justify-content: space-between;
   gap: 32px;
 }
-.hero-bf-card {
-  width: 340px;
-  flex: 0 0 340px;
-  padding: 20px 22px;
-  border-radius: 22px;
-  background: rgba(3, 22, 38, 0.78);
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  backdrop-filter: blur(14px);
-  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.38);
+.hero-xmas-card {
+  width: 360px;
+  flex: 0 0 360px;
+  padding: 22px 24px;
+  border-radius: 24px;
+  background: linear-gradient(155deg, rgba(4, 28, 48, 0.86) 0%, rgba(7, 45, 66, 0.84) 100%);
+  border: 1px solid rgba(251, 191, 36, 0.42);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 24px 54px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(255, 255, 255, 0.08) inset;
   color: #ffffff;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 13px;
 }
-.hero-bf-badges {
+.hero-xmas-badges {
   display: flex;
   align-items: center;
   gap: 8px;
   flex-wrap: wrap;
 }
-.hero-bf-tag {
-  background: #dc2626;
-  color: #ffffff;
+.hero-xmas-tag {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: #0b1926;
   font-size: 0.72rem;
   font-weight: 900;
   letter-spacing: 0.06em;
-  padding: 4px 10px;
+  padding: 4px 11px;
   border-radius: 999px;
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.32);
 }
-.hero-bf-pct {
-  background: rgba(34, 216, 238, 0.18);
+.hero-xmas-pill {
+  background: rgba(45, 212, 191, 0.16);
   color: #5eead4;
-  border: 1px solid rgba(94, 234, 212, 0.4);
-  font-size: 0.76rem;
-  font-weight: 900;
+  border: 1px solid rgba(94, 234, 212, 0.38);
+  font-size: 0.74rem;
+  font-weight: 800;
   padding: 3px 10px;
   border-radius: 999px;
 }
-.hero-bf-title {
+.hero-xmas-title {
   display: block;
-  font-size: 1.15rem;
-  line-height: 1.25;
+  font-size: 1.2rem;
+  line-height: 1.24;
   font-weight: 900;
   color: #ffffff;
   letter-spacing: -0.02em;
 }
-.hero-bf-title em {
+.hero-xmas-title em {
   font-style: normal;
-  color: #38bdf8;
+  color: #fde68a;
 }
-.hero-bf-desc {
-  font-size: 0.83rem !important;
-  line-height: 1.42 !important;
-  color: rgba(255, 255, 255, 0.8) !important;
+.hero-xmas-desc {
+  font-size: 0.84rem !important;
+  line-height: 1.44 !important;
+  color: rgba(255, 255, 255, 0.84) !important;
   margin: 0 !important;
 }
-.hero-bf-countdown-wrap {
-  background: rgba(0, 12, 24, 0.55);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 14px;
-  padding: 10px 12px;
-}
-.hero-bf-countdown-label {
-  display: block;
-  font-size: 0.64rem;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  color: rgba(255, 255, 255, 0.65);
-  margin-bottom: 6px;
-}
-.hero-bf-countdown {
+.hero-xmas-perks {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 4px;
+  flex-direction: column;
+  gap: 8px;
+  background: rgba(0, 14, 28, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 11px 13px;
 }
-.hero-bf-countdown i {
-  font-style: normal;
-  font-weight: 900;
-  color: rgba(255, 255, 255, 0.45);
-  font-size: 1.05rem;
-  margin-top: -10px;
+.hero-xmas-perk {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
 }
-.hero-bf-unit {
-  flex: 1;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 10px;
-  padding: 6px 4px;
-  text-align: center;
+.hero-xmas-perk span {
+  font-size: 1rem;
+  line-height: 1.2;
+  margin-top: 1px;
 }
-.hero-bf-unit b {
+.hero-xmas-perk b {
   display: block;
-  font-size: 1.18rem;
-  line-height: 1.1;
-  font-weight: 900;
+  font-size: 0.82rem;
+  line-height: 1.2;
   color: #ffffff;
-  font-variant-numeric: tabular-nums;
+  font-weight: 800;
 }
-.hero-bf-unit span {
+.hero-xmas-perk small {
   display: block;
-  font-size: 0.62rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: rgba(255, 255, 255, 0.68);
-  margin-top: 2px;
+  font-size: 0.72rem;
+  line-height: 1.3;
+  color: rgba(255, 255, 255, 0.72);
+  margin-top: 1px;
 }
-.hero-bf-cta {
+.hero-xmas-cta {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 6px;
   width: 100%;
-  padding: 12px 16px;
-  border-radius: 12px;
-  background: linear-gradient(135deg, #ef4444, #b91c1c);
-  color: #ffffff !important;
-  font-size: 0.88rem;
+  padding: 13px 16px;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  color: #062133 !important;
+  font-size: 0.9rem;
   font-weight: 900;
-  box-shadow: 0 8px 20px rgba(220, 38, 38, 0.35);
+  box-shadow: 0 10px 24px rgba(245, 158, 11, 0.36);
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
-.hero-bf-cta:hover {
+.hero-xmas-cta:hover {
   transform: translateY(-1px);
-  box-shadow: 0 12px 24px rgba(220, 38, 38, 0.5);
+  box-shadow: 0 14px 28px rgba(245, 158, 11, 0.5);
+}
+.hero-xmas-quicklinks {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.hero-xmas-quicklinks a {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.86);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  padding: 4px 10px;
+  border-radius: 999px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.hero-xmas-quicklinks a:hover {
+  background: rgba(251, 191, 36, 0.2);
+  color: #fde68a;
+  border-color: rgba(251, 191, 36, 0.45);
 }
 @media (max-width: 1024px) {
   .reference-hero-layout {
     flex-direction: column;
     align-items: flex-start;
   }
-  .hero-bf-card {
+  .hero-xmas-card {
     width: 100%;
     max-width: 520px;
     flex: 1 1 auto;
   }
 }
-.bf-section {
-  background: linear-gradient(180deg, #f0f9fa 0%, #ffffff 100%);
-  border-top: 1px solid #d6ecee;
-  border-bottom: 1px solid #d6ecee;
+.xmas-section {
+  background: linear-gradient(180deg, #f3faf9 0%, #ffffff 100%);
+  border-top: 1px solid #d4ecea;
+  border-bottom: 1px solid #d4ecea;
 }
-.bf-card-top {
+.xmas-card-top {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -1009,19 +1014,20 @@ html, body {
   flex-wrap: wrap;
   margin-bottom: 6px;
 }
-.bf-discount-badge {
+.xmas-badge {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  background: #b91c1c;
-  color: #ffffff;
-  font-size: 0.76rem;
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fcd34d;
+  font-size: 0.74rem;
   font-weight: 900;
   padding: 4px 10px;
   border-radius: 999px;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
 }
-.bf-gift-pill {
+.xmas-gift-pill {
   display: inline-flex;
   align-items: center;
   gap: 5px;
@@ -1033,81 +1039,34 @@ html, body {
   padding: 3px 9px;
   border-radius: 999px;
 }
-.bf-price-compare {
-  display: flex;
-  align-items: baseline;
-  gap: 8px;
-  flex-wrap: wrap;
-  margin: 8px 0 4px;
-  font-size: 0.86rem;
-  color: #496573;
-}
-.bf-price-compare s {
-  color: #7c939e;
-  font-weight: 600;
-}
-.bf-price-compare strong {
-  color: #07596b;
-  font-size: 1.05rem;
-  font-weight: 900;
-}
-.bf-save-tag {
-  color: #991b1b;
-  background: #fef2f2;
-  border: 1px solid #fecaca;
-  border-radius: 6px;
-  padding: 2px 7px;
-  font-size: 0.75rem;
-  font-weight: 800;
-}
-.bf-highlight-bar {
+.xmas-highlight-bar {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
   flex-wrap: wrap;
   margin-top: 24px;
-  padding: 18px 22px;
+  padding: 20px 24px;
   border-radius: 18px;
-  background: #062f49;
+  background: linear-gradient(135deg, #062f49 0%, #09455e 100%);
+  border: 1px solid rgba(251, 191, 36, 0.35);
   color: #ffffff;
 }
-.bf-highlight-bar p {
+.xmas-highlight-bar p {
   margin: 4px 0 0;
   color: rgba(255, 255, 255, 0.86);
   font-size: 0.92rem;
 }
-.bf-highlight-bar strong {
+.xmas-highlight-bar strong {
   color: #ffffff;
-  font-size: 1.05rem;
+  font-size: 1.06rem;
 }
-.bf-intent-chip {
-  border-color: #fca5a5 !important;
-  background: #fef2f2 !important;
-  color: #b91c1c !important;
+.button-xmas-gold {
+  background: linear-gradient(135deg, #fbbf24, #f59e0b) !important;
+  color: #062133 !important;
+  border-color: transparent !important;
   font-weight: 900 !important;
 }
-.bf-intent-chip.active {
-  background: #dc2626 !important;
-  border-color: #dc2626 !important;
-  color: #ffffff !important;
-}
-.bf-inline-badge {
-  display: inline-block;
-  align-self: flex-start;
-  background: #fef2f2;
-  color: #b91c1c;
-  border: 1px solid #fecaca;
-  border-radius: 6px;
-  padding: 2px 7px;
-  font-size: 0.68rem !important;
-  font-weight: 900 !important;
-  margin-bottom: 3px;
-}
-.booking-offer-bf-row {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex-wrap: wrap;
-  margin-bottom: 8px;
+.button-xmas-gold:hover {
+  filter: brightness(1.05);
 }

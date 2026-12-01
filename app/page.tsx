@@ -7,7 +7,7 @@ import { guides } from "@/data/guides";
 import { SiteCard } from "@/components/SiteCard";
 import { SpeciesCard } from "@/components/SpeciesCard";
 import { BookingOptions } from "@/components/BookingOptions";
-import { BlackFridayHeroCard } from "@/components/BlackFridayHeroCard";
+import { ChristmasHeroCard } from "@/components/ChristmasHeroCard";
 import { buildActivityCardSummary } from "@/lib/activity-filters";
 
 const FEATURED_ACTIVITY_SLUGS = [
@@ -19,54 +19,36 @@ const FEATURED_ACTIVITY_SLUGS = [
   "inmersion-de-buceo-en-la-costa-de-algeciras-57620",
 ];
 
-const BLACK_FRIDAY_DEALS = [
+const CHRISTMAS_GIFT_PICKS = [
   {
-    slug: "curso-open-water-diver-alojamiento-tenerife-5-dias-61742",
-    discountPct: "−43 %",
-    oldPrice: 599,
-    nowPrice: 345,
-    saveEur: 254,
-    giftNote: "Curso + 5 días alojamiento · Tenerife",
-  },
-  {
-    slug: "curso-padi-open-water-diver-gran-canaria-506",
-    discountPct: "−23 %",
-    oldPrice: 350,
-    nowPrice: 270,
-    saveEur: 80,
-    giftNote: "Título PADI oficial · Gran Canaria",
-  },
-  {
-    slug: "open-water-diver-el-hierro-y-alojamiento-6-noches-54886",
-    discountPct: "−32 %",
-    oldPrice: 510,
-    nowPrice: 350,
-    saveEur: 160,
-    giftNote: "Curso + 6 noches en La Restinga",
+    slug: "bautismo-de-buceo-en-gran-canaria-3-h-375",
+    giftTag: "Ideal para estrenarse",
+    giftNote: "Bono sin fecha · 3 h con equipo",
   },
   {
     slug: "bautismo-buceo-tenerife-46044",
-    discountPct: "−27 %",
-    oldPrice: 95,
-    nowPrice: 70,
-    saveEur: 25,
-    giftNote: "Agua a 21 °C en invierno · Bono sin fecha",
-  },
-  {
-    slug: "bautismo-de-buceo-en-gran-canaria-3-h-375",
-    discountPct: "−25 %",
-    oldPrice: 60,
-    nowPrice: 45,
-    saveEur: 15,
-    giftNote: "Ideal para regalar · 3 horas con equipo",
+    giftTag: "Agua a 21 °C en invierno",
+    giftNote: "Bono regalo · Sur de Tenerife",
   },
   {
     slug: "bautizo-de-buceo-en-la-restinga-certificacion-padi-54890",
-    discountPct: "−25 %",
-    oldPrice: 60,
-    nowPrice: 45,
-    saveEur: 15,
-    giftNote: "Reserva Marina de El Hierro · PADI",
+    giftTag: "Reserva Marina El Hierro",
+    giftNote: "Experiencia PADI · Bono sin fecha",
+  },
+  {
+    slug: "curso-padi-open-water-diver-gran-canaria-506",
+    giftTag: "Regalo estrella · Título oficial",
+    giftNote: "Carnet PADI internacional",
+  },
+  {
+    slug: "curso-open-water-diver-alojamiento-tenerife-5-dias-61742",
+    giftTag: "Viaje + Curso Open Water",
+    giftNote: "Incluye 5 días de alojamiento",
+  },
+  {
+    slug: "open-water-diver-el-hierro-y-alojamiento-6-noches-54886",
+    giftTag: "Escapada completa",
+    giftNote: "Curso + 6 noches en La Restinga",
   },
 ];
 
@@ -74,9 +56,9 @@ export default function HomePage() {
   const featuredActivities = FEATURED_ACTIVITY_SLUGS.map((slug) =>
     activities.find((a) => a.slug === slug)
   ).filter((a): a is NonNullable<typeof a> => Boolean(a));
-  const blackFridayDeals = BLACK_FRIDAY_DEALS.map((deal) => {
-    const activity = activities.find((a) => a.slug === deal.slug);
-    return activity ? { ...deal, activity } : null;
+  const christmasGiftPicks = CHRISTMAS_GIFT_PICKS.map((pick) => {
+    const activity = activities.find((a) => a.slug === pick.slug);
+    return activity ? { ...pick, activity } : null;
   }).filter((d): d is NonNullable<typeof d> => Boolean(d));
   const featuredSites = diveSites.filter((site) =>
     ["Illes Medes", "Islas Hormigas", "Parque Nacional de Cabrera", "La Restinga", "Playa Chica", "Maro–Cerro Gordo"].includes(site.name)
@@ -154,7 +136,7 @@ export default function HomePage() {
             </div>
           </div>
 
-          <BlackFridayHeroCard />
+          <ChristmasHeroCard activityCount={activities.length} />
         </div>
         <div className="reference-swoosh" aria-hidden="true" />
       </section>
@@ -190,23 +172,26 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section bf-section" id="ofertas-black-friday-navidad">
+      <section className="section xmas-section" id="regalar-buceo-navidad">
         <div className="container">
           <div className="section-heading">
             <div>
-              <span className="eyebrow">ESPECIAL BLACK FRIDAY, NAVIDAD E INVIERNO 2026 · HASTA −43 %</span>
-              <h2>Ofertas Black Friday en bautismos y cursos de buceo (para regalar sin fecha o bucear en Canarias)</h2>
+              <span className="eyebrow">ESPECIAL NAVIDAD Y REYES · BONO REGALO SIN FECHA</span>
+              <h2>Regala una experiencia de buceo esta Navidad (quien lo recibe elige el día)</h2>
               <p style={{ marginTop: "0.45rem", color: "#496573", maxWidth: "820px" }}>
-                Seleccionamos las mayores rebajas activas en escuelas verificadas de la costa española (hasta el 30 de noviembre). Puedes reservarlas con descuento en formato <strong>bono regalo sin fecha fija</strong> —quien lo recibe elige el día en primavera o verano— o aprovechar los 21 °C del agua este invierno en Canarias.
+                Sorprende estas fiestas con un bautismo en el mar, un curso Open Water o una escapada de invierno a Canarias (agua a 21 °C). Al reservar puedes elegir formato <strong>bono regalo sin fecha fija</strong> listo en PDF para entregar en Navidad o Reyes.
               </p>
             </div>
+            <Link href="/actividades" className="text-link">
+              Ver las {activities.length} actividades →
+            </Link>
           </div>
           <div className="guide-grid" style={{ marginTop: "1.5rem" }}>
-            {blackFridayDeals.map(({ activity, discountPct, oldPrice, nowPrice, saveEur, giftNote }) => (
+            {christmasGiftPicks.map(({ activity, giftTag, giftNote }) => (
               <article className="guide-card" key={activity.slug}>
-                <div className="bf-card-top">
-                  <span className="bf-discount-badge">BLACK FRIDAY {discountPct}</span>
-                  <span className="bf-gift-pill">🎁 {giftNote}</span>
+                <div className="xmas-card-top">
+                  <span className="xmas-badge">🎁 {giftTag}</span>
+                  <span className="xmas-gift-pill">{giftNote}</span>
                 </div>
                 <span className="eyebrow">
                   {activity.type} · {activity.destination} ({activity.region})
@@ -214,29 +199,24 @@ export default function HomePage() {
                 <h3>
                   <Link href={`/actividades/${activity.slug}`}>{activity.title}</Link>
                 </h3>
-                <div className="bf-price-compare">
-                  <span>Antes <s>{oldPrice} €</s></span>
-                  <strong>Ahora {nowPrice} €</strong>
-                  <span className="bf-save-tag">Ahorras {saveEur} €</span>
-                </div>
                 <p>{buildActivityCardSummary(activity)}</p>
-                <BookingOptions activity={activity} placement="home-bf-card" />
+                <BookingOptions activity={activity} placement="home-navidad-card" />
               </article>
             ))}
           </div>
-          <div className="bf-highlight-bar">
+          <div className="xmas-highlight-bar">
             <div>
-              <strong>¿Buscas acertar con un regalo de buceo en Black Friday, Navidad o Reyes?</strong>
+              <strong>¿Buscas acertar con un regalo de buceo en Navidad o Reyes?</strong>
               <p>
-                Consulta nuestra comparativa de precios con bono sin fecha fija (válido hasta 5 años) o planifica una escapada de invierno a aguas templadas.
+                Filtra entre {activities.length} experiencias en toda España con bono sin fecha fija o consulta nuestra guía rápida para elegir entre bautismo y curso Open Water.
               </p>
             </div>
             <div style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap" }}>
-              <Link href="/guias/regalar-bautismo-o-curso-de-buceo" className="button button-primary">
-                Guía de regalos y Black Friday →
+              <Link href="/actividades" className="button button-xmas-gold">
+                Explorar actividades para regalar →
               </Link>
-              <Link href="/guias/viaje-de-buceo-a-lanzarote" className="button button-ghost">
-                Bucear en Canarias en invierno
+              <Link href="/guias/regalar-bautismo-o-curso-de-buceo" className="button button-ghost">
+                Guía para regalar buceo
               </Link>
             </div>
           </div>

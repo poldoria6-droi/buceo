@@ -512,7 +512,8 @@ async function run() {
           priceMap[p.offerId] = p.liveRecommendedPrice;
           for (const act of exp.activities) {
             for (const o of act.offers || []) {
-              if ((o.href || "").includes(`--o${p.offerId}`)) {
+              const mId = ((o.href || "").match(/--o(\d+)/) || [])[1];
+              if (mId === p.offerId) {
                 o.priceFrom = p.liveRecommendedPrice;
               }
             }
