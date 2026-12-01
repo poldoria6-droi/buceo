@@ -849,157 +849,63 @@ html, body {
   }
 }
 
-/* Christmas Gift Campaign Styles */
+/* Christmas Gift Campaign Styles (subtle oceanic glass) */
 #regalar-buceo-navidad {
   scroll-margin-top: 80px;
 }
-.reference-hero-layout {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 32px;
-}
-.hero-xmas-card {
-  width: 360px;
-  flex: 0 0 360px;
-  padding: 22px 24px;
-  border-radius: 24px;
-  background: linear-gradient(155deg, rgba(4, 28, 48, 0.86) 0%, rgba(7, 45, 66, 0.84) 100%);
-  border: 1px solid rgba(251, 191, 36, 0.42);
-  backdrop-filter: blur(16px);
-  box-shadow: 0 24px 54px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(255, 255, 255, 0.08) inset;
-  color: #ffffff;
-  display: flex;
-  flex-direction: column;
-  gap: 13px;
-}
-.hero-xmas-badges {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-}
-.hero-xmas-tag {
-  background: linear-gradient(135deg, #f59e0b, #d97706);
-  color: #0b1926;
-  font-size: 0.72rem;
-  font-weight: 900;
-  letter-spacing: 0.06em;
-  padding: 4px 11px;
-  border-radius: 999px;
-  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.32);
-}
-.hero-xmas-pill {
-  background: rgba(45, 212, 191, 0.16);
-  color: #5eead4;
-  border: 1px solid rgba(94, 234, 212, 0.38);
-  font-size: 0.74rem;
-  font-weight: 800;
-  padding: 3px 10px;
-  border-radius: 999px;
-}
-.hero-xmas-title {
-  display: block;
-  font-size: 1.2rem;
-  line-height: 1.24;
-  font-weight: 900;
-  color: #ffffff;
-  letter-spacing: -0.02em;
-}
-.hero-xmas-title em {
-  font-style: normal;
-  color: #fde68a;
-}
-.hero-xmas-desc {
-  font-size: 0.84rem !important;
-  line-height: 1.44 !important;
-  color: rgba(255, 255, 255, 0.84) !important;
-  margin: 0 !important;
-}
-.hero-xmas-perks {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  background: rgba(0, 14, 28, 0.45);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 16px;
-  padding: 11px 13px;
-}
-.hero-xmas-perk {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-}
-.hero-xmas-perk span {
-  font-size: 1rem;
-  line-height: 1.2;
-  margin-top: 1px;
-}
-.hero-xmas-perk b {
-  display: block;
-  font-size: 0.82rem;
-  line-height: 1.2;
-  color: #ffffff;
-  font-weight: 800;
-}
-.hero-xmas-perk small {
-  display: block;
-  font-size: 0.72rem;
-  line-height: 1.3;
-  color: rgba(255, 255, 255, 0.72);
-  margin-top: 1px;
-}
-.hero-xmas-cta {
+.hero-xmas-strip {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  gap: 6px;
-  width: 100%;
-  padding: 13px 16px;
-  border-radius: 13px;
-  background: linear-gradient(135deg, #fbbf24, #f59e0b);
-  color: #062133 !important;
-  font-size: 0.9rem;
-  font-weight: 900;
-  box-shadow: 0 10px 24px rgba(245, 158, 11, 0.36);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
-}
-.hero-xmas-cta:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 14px 28px rgba(245, 158, 11, 0.5);
-}
-.hero-xmas-quicklinks {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
+  gap: 11px;
   flex-wrap: wrap;
+  margin-top: 14px;
+  padding: 10px 15px;
+  max-width: 100%;
+  border-radius: 14px;
+  background: rgba(2, 34, 54, 0.54);
+  border: 1px solid rgba(94, 234, 212, 0.34);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.18);
+  color: #ffffff;
+  text-decoration: none;
+  transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
 }
-.hero-xmas-quicklinks a {
-  font-size: 0.74rem;
-  font-weight: 700;
-  color: rgba(255, 255, 255, 0.86);
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  padding: 4px 10px;
+.hero-xmas-strip:hover {
+  background: rgba(4, 45, 70, 0.72);
+  border-color: rgba(94, 234, 212, 0.62);
+  transform: translateY(-1px);
+}
+.hero-xmas-strip-pill {
+  background: rgba(34, 216, 238, 0.16);
+  color: #7ef3e8;
+  border: 1px solid rgba(94, 234, 212, 0.42);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  padding: 3px 10px;
   border-radius: 999px;
-  transition: background 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
 }
-.hero-xmas-quicklinks a:hover {
-  background: rgba(251, 191, 36, 0.2);
-  color: #fde68a;
-  border-color: rgba(251, 191, 36, 0.45);
+.hero-xmas-strip-text {
+  font-size: 0.87rem;
+  line-height: 1.35;
+  color: rgba(255, 255, 255, 0.9);
 }
-@media (max-width: 1024px) {
-  .reference-hero-layout {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-  .hero-xmas-card {
-    width: 100%;
-    max-width: 520px;
-    flex: 1 1 auto;
-  }
+.hero-xmas-strip-text strong {
+  color: #ffffff;
+  font-weight: 800;
+}
+.hero-xmas-strip-text em {
+  font-style: normal;
+  color: #7ef3e8;
+  font-weight: 600;
+}
+.hero-xmas-strip-cta {
+  margin-left: auto;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #38e2f4;
+  white-space: nowrap;
 }
 .xmas-section {
   background: linear-gradient(180deg, #f3faf9 0%, #ffffff 100%);
@@ -1018,11 +924,11 @@ html, body {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  background: #fef3c7;
-  color: #92400e;
-  border: 1px solid #fcd34d;
+  background: #e0f5f7;
+  color: #065a6b;
+  border: 1px solid #a9dfe5;
   font-size: 0.74rem;
-  font-weight: 900;
+  font-weight: 800;
   padding: 4px 10px;
   border-radius: 999px;
   letter-spacing: 0.01em;
@@ -1031,11 +937,11 @@ html, body {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  background: #e6f6f4;
-  color: #095d6a;
-  border: 1px solid #bce3de;
-  font-size: 0.74rem;
-  font-weight: 800;
+  background: #f1f8f9;
+  color: #2f5b67;
+  border: 1px solid #d0e5e8;
+  font-size: 0.73rem;
+  font-weight: 700;
   padding: 3px 9px;
   border-radius: 999px;
 }
@@ -1049,7 +955,7 @@ html, body {
   padding: 20px 24px;
   border-radius: 18px;
   background: linear-gradient(135deg, #062f49 0%, #09455e 100%);
-  border: 1px solid rgba(251, 191, 36, 0.35);
+  border: 1px solid rgba(94, 234, 212, 0.28);
   color: #ffffff;
 }
 .xmas-highlight-bar p {
@@ -1060,13 +966,4 @@ html, body {
 .xmas-highlight-bar strong {
   color: #ffffff;
   font-size: 1.06rem;
-}
-.button-xmas-gold {
-  background: linear-gradient(135deg, #fbbf24, #f59e0b) !important;
-  color: #062133 !important;
-  border-color: transparent !important;
-  font-weight: 900 !important;
-}
-.button-xmas-gold:hover {
-  filter: brightness(1.05);
 }
